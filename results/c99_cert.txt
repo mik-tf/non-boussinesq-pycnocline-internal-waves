@@ -1,0 +1,20 @@
+localFlux: 2400 cases PASS, max_abs_residual=0x1.7p-33 (1.673e-10)
+modeSlope: 1500 cases PASS, min_lo_margin=0x1.10a137f38c4d9p-12 (2.600000e-04), min_hi_margin=0x1.1e451d215b78p-15 (3.412604e-05)
+galerkin_LDL_inertia (M=32): 64 finite-matrix cases PASS, modes n=0..3 enclosed in (sqrt(d_n^2+k^2 b^2/2), d_n+b^2/4)
+large_k_envelope_bounds (k=10000): min_lo_inc=0x1.ff891fffffffep-3 (0.249773264), max_hi_inc2=0x1.003b81b64e056p-1 (0.500454000)
+mode_count_consistency: 288 cutoff/tie cases PASS
+ALL_CERTIFIED_PASS
+---
+=== Paired Sabotage Self-Test ===
+control_baseline: PASS (exit=0)
+mutant_coeff_half (0.5->0.60): REJECTED (exit=1)
+mutant_coeff_quarter (0.25->0.18): REJECTED (exit=1)
+mutant_flux_sign (+2lx->-2lx): REJECTED (exit=1)
+mutant_inertia_shift (tau+5.0): REJECTED (exit=1)
+SELFTEST_PASS: 1 control PASS, 4 sabotaged mutants REJECTED
+---
+compiler: gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+FMA=0 (O0=0, O2=0)
+libm_transcendental_sqrt=0 (fesetround only)
+-O0 == -O2 == UBSan (sha256: a99c8b3d7d66db8a009ea2b4304b6d49f26460f355483c982f38e9408e42e43f)
+selftest -O0 == -O2 == UBSan (sha256: 4affd0df15aa029b9ba5e6dca427c8873380cb144b56ca8d17e7b35fb7df1c0a)

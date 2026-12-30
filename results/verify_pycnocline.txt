@@ -1,0 +1,45 @@
+=== 1. SymPy Symbolic Verification ===
+localFlux symbolic residual: 0
+ODE flux calculus residual: 0
+modeSlope symbolic residual: 0
+
+=== 2. Gegenbauer Spectral Matrix Verification (M=140 vs M=160) ===
+Convergence M=120 vs 160 (k=1, b=2, n=0..5): 7.105e-15
+Convergence M=140 vs 160 (k=1, b=2, n=0..5): 1.421e-14
+Total (k, b, n) modes verified: 294
+Global grid max|lam_140 - lam_160| across 49 pairs   : 6.821e-13
+Sandwich lower margin min(lam - sqrt(d^2+k^2*b^2/2)): +1.612505e-07
+Sandwich upper margin min(d + b^2/4 - lam)         : +4.224271e-07
+Slope lower margin min(2*lam*lam'/b - k^2)         : +1.315892e-04
+Slope upper margin min(lam - 2*lam*lam'/b)         : +1.986906e-02
+Hellmann-Feynman vs FD max(|d| / max(1,|lam'|))    : 7.223e-08
+Hellmann-Feynman vs FD max(|d| / |lam'|)           : 7.682e-06
+
+Frequency shifts omega_n/N0 - omega_n^Groen/N0 at b=0.05:
+  k=0.5: [-1.002033e-04, -1.362641e-05, -3.363274e-06]
+  k=1.0: [-6.628058e-05, -1.316228e-05, -4.259877e-06]
+  k=2.0: [-3.239855e-05, -1.002320e-05, -4.247019e-06]
+
+Large-k sharpness check (b=2.0, n=0,1):
+  k=  5.0: (lam-d)/b^2=[0.2241425 0.1975025], (lam^2-d^2)/(k^2*b^2)=[0.5459803 0.6698496]
+  k= 20.0: (lam-d)/b^2=[0.2436283 0.2328926], (lam^2-d^2)/(k^2*b^2)=[0.5122129 0.5385242]
+  k= 50.0: (lam-d)/b^2=[0.2474774 0.2427703], (lam^2-d^2)/(k^2*b^2)=[0.5049518 0.5151558]
+  k=100.0: (lam-d)/b^2=[0.2487441 0.2463182], (lam^2-d^2)/(k^2*b^2)=[0.5024877 0.5075382]
+  k=200.0: (lam-d)/b^2=[0.2493735 0.2481421], (lam^2-d^2)/(k^2*b^2)=[0.5012469 0.5037595]
+
+=== 3. Mode-Count Sandwich & Ordered Crossings ===
+  k=1.0, b=1.0: 11 cutoffs (including exact ties T=d_n) PASS
+  k=0.5, b=2.0: 11 cutoffs (including exact ties T=d_n) PASS
+  k=2.0, b=1.5: 11 cutoffs (including exact ties T=d_n) PASS
+  Strict monotonicity verified on b in [0, 6] (min step diff = 1.416678e-03)
+
+=== 4. Independent RK5(4) ODE Shooting Cross-Check ===
+  k=1.0, b=0.05: lam=[ 2.00037499  6.00038691 12.00035417], max|Gegenbauer-RK5(4)|=4.57e-14
+  k=2.0, b=0.05: lam=[ 6.00047619 12.00041667 20.00037987], max|Gegenbauer-RK5(4)|=4.62e-14
+  k=1.0, b=1.0: lam=[ 2.14876524  6.15547281 12.14177658], max|Gegenbauer-RK5(4)|=1.37e-13
+  k=1.0, b=5.0: lam=[ 5.02703985 10.2839057  15.58816304], max|Gegenbauer-RK5(4)|=5.01e-13
+  k=0.5, b=2.0: lam=[1.13535529 4.40564951 9.30842099], max|Gegenbauer-RK5(4)|=4.10e-13
+  k=2.0, b=3.0: lam=[ 7.67735035 13.51039762 21.37070464], max|Gegenbauer-RK5(4)|=4.09e-13
+Max shooting vs spectral discrepancy: 5.01e-13
+
+ALL_PYTHON_VERIFICATION_PASS

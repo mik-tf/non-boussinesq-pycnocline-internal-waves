@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Exact Weighted Flux Identity, All-Mode Two-Sided Dispersion Sandwich, and Ordered Crossings for Non-Boussinesq Internal Gravity Waves in a Smooth Exponential-tanh Pycnocline"
+type: article
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: Independent researcher
+date-released: 2026-12-30
+version: "1.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/mik-tf/non-boussinesq-pycnocline-internal-waves"
+keywords:
+  - internal gravity waves
+  - non-Boussinesq approximation
+  - exponential-tanh pycnocline
+  - Groen dispersion relation
+  - Sturm-Liouville eigenvalues
+  - weighted flux identity

@@ -1,0 +1,31 @@
+{
+  "title": "Exact Weighted Flux Identity, All-Mode Two-Sided Dispersion Sandwich, and Ordered Crossings for Non-Boussinesq Internal Gravity Waves in a Smooth Exponential-tanh Pycnocline",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/non-boussinesq-pycnocline-internal-waves",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>We study linear internal gravity waves without background shear in an unbounded smooth pycnocline with exponential-tanh density rho(y) = rho_0 exp(-b tanh y) (b &gt;= 0) and buoyancy profile p(y) = sech^2 y. For every horizontal wavenumber k &gt; 0, the non-Boussinesq vertical structure problem -(rho psi')' + k^2 rho psi = lambda rho p psi has simple real-analytic eigenvalue branches lambda_n(b) = k^2/(omega_n/N_0)^2 emerging from Groen's Boussinesq spectrum d_n = (k+n)(k+n+1) at b = 0. Using a Liouville reduction on (-1, 1) together with an exact weighted flux-derivative identity that cancels the odd tanh(y) sech^2(y) density-gradient term, we prove 2 lambda_n(b) lambda_n'(b) = b E_n(b) with E_n(b) in (k^2, lambda_n(b)) for every mode n &gt;= 0, k &gt; 0, and b &gt; 0. Integrating this differential sandwich yields uniform two-sided bounds sqrt(d_n^2 + k^2 b^2/2) &lt; lambda_n(b) &lt; d_n + b^2/4 and the reversed frequency comparison strictly below Groen's Boussinesq frequency, where both quadratic coefficients 1/2 and 1/4 are uniformly sharp as k tends to infinity. We deduce exact integer mode-count enclosures and prove that every level T &gt; d_n is crossed monotonically and uniquely as b increases. The algebraic and differential-comparison cores are verified in Lean 4, alongside a transcendental-free C99 interval certifier and independent spectral and ODE shooting checks.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "internal gravity waves",
+    "non-Boussinesq approximation",
+    "exponential-tanh pycnocline",
+    "Groen dispersion relation",
+    "Sturm-Liouville eigenvalues",
+    "weighted flux identity"
+  ],
+  "language": "eng"
+}

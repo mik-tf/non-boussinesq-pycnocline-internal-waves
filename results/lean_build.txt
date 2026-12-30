@@ -1,0 +1,18 @@
+⚠ [18250/18254] Replayed InternalWaves.Basic
+warning: InternalWaves/Basic.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18254] Ran InternalWaves.Basic:irArts
+warning: InternalWaves/Basic.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18254 jobs).
+'localFlux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'modeSlope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'modeSandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'frequencySandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'modeCountSandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'uniqueLevelCrossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_challenge_match_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_challenge_match_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_challenge_match_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_challenge_match_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_challenge_match_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_challenge_match_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_CHALLENGE_AND_LEANCHECKER_PASS
