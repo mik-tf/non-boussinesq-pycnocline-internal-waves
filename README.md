@@ -2,7 +2,11 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30.
+Version 1.0.1, 2026-12-31.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25822521.svg)](https://doi.org/10.5281/zenodo.25822521)
+
+Archived at [doi:10.5281/zenodo.25822521](https://doi.org/10.5281/zenodo.25822521).
 
 The research paper proves an exact weighted flux-derivative identity and uniform two-sided dispersion bounds for every internal gravity-wave mode in an unbounded smooth exponential-tanh pycnocline without background shear flow.
 
@@ -41,7 +45,7 @@ The Lean proofs in `lean/InternalWaves/Basic.lean` build without `sorry` and wit
 
 ## Cite as
 
-Michaël Perreault, *Exact Weighted Flux Identity, All-Mode Two-Sided Dispersion Sandwich, and Ordered Crossings for Non-Boussinesq Internal Gravity Waves in a Smooth Exponential-tanh Pycnocline*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Exact Weighted Flux Identity, All-Mode Two-Sided Dispersion Sandwich, and Ordered Crossings for Non-Boussinesq Internal Gravity Waves in a Smooth Exponential-tanh Pycnocline*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 

@@ -2,7 +2,7 @@
 title: "Do heavier layers slow internal ocean waves? An exact answer for smooth pycnoclines"
 description: "A plain-language introduction to the paper: why keeping full density inertia in a smooth exponential-tanh pycnocline always lowers every normalized wave-mode frequency relative to Groen's Boussinesq prediction, trapped inside sharp upper and lower formulas."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -25,7 +25,7 @@ header_title: "Do heavier layers slow internal ocean waves?"
 
 **Keywords.** internal gravity waves; ocean pycnocline; non-Boussinesq effect; dispersion relation; wave modes.
 
-*Version 1.0, 2026-12-30. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822521](https://doi.org/10.5281/zenodo.25822521). This text is licensed under CC BY 4.0.*
 
 # Waves inside a layered ocean {#sec.waves}
 

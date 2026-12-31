@@ -2,7 +2,7 @@
 title: "Exact Weighted Flux Identity, All-Mode Two-Sided Dispersion Sandwich, and Ordered Crossings for Non-Boussinesq Internal Gravity Waves in a Smooth Exponential-tanh Pycnocline"
 description: "An exact weighted flux identity cancels the odd drift term in the non-Boussinesq internal gravity-wave problem for an exponential-tanh pycnocline, proving a uniform two-sided dispersion sandwich, sharp quadratic constants 1/2 and 1/4, mode-count bounds, and unique level crossings for every mode."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -35,7 +35,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 76B55 (primary); 34L15, 34B24, 35Q35 (secondary).
 
-*Version 1.0, 2026-12-30. Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822521](https://doi.org/10.5281/zenodo.25822521). Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 # Introduction {#sec.intro}
 
@@ -280,7 +280,7 @@ The exponential-tanh pycnocline admits an exact weighted flux identity that canc
 
 # Code and data {#sec.code}
 
-This archive contains the Lean 4 formalization in `lean/` (including `lean/Challenge.lean`), the C99 interval certifier and Python spectral/ODE verification scripts in `code/`, archived logs and checksums in `results/`, publication figures in `figures/`, and a companion non-specialist introduction in `intro/`. The code and data are archived at https://github.com/mik-tf/non-boussinesq-pycnocline-internal-waves; the archived DOI is added in version 1.0.1.
+This archive contains the Lean 4 formalization in `lean/` (including `lean/Challenge.lean`), the C99 interval certifier and Python spectral/ODE verification scripts in `code/`, archived logs and checksums in `results/`, publication figures in `figures/`, and a companion non-specialist introduction in `intro/`. The code and data are archived at https://github.com/mik-tf/non-boussinesq-pycnocline-internal-waves (DOI: 10.5281/zenodo.25822521).
 
 # Acknowledgements {#sec.ack .unnumbered}
 
